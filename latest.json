@@ -1,0 +1,11 @@
+{
+    "version":  "0.2.0",
+    "notes":  "Новый интерфейс в стиле сайта NeverTime:\n• боковая панель со всеми разделами и настройками;\n• главная страница: состояние игры, адрес сервера, акция и ответы на популярные вопросы;\n• панель запуска внизу любого раздела;\n• онлайн сервера и язык в верхней строке окна.\n\nЛаунчер теперь обновляется сам: новая версия скачивается в фоне и ставится, когда вы его закрываете.",
+    "pub_date":  "2026-12-26T18:53:18Z",
+    "platforms":  {
+                      "windows-x86_64":  {
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSSi84WUZ1bUxFVU5KcGdSQXRCSVlnVW5zK2d5T3FNZzVzOU50L1RVc3NGS2tGdFpYNkVrTTNMbTFyb2l3bFczT25qQVQzR0gyVzQyT3FvNEQwMThDK2FQYTFKenNKUXdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzExMTk3CWZpbGU6TmV2ZXJUaW1lLUxhdW5jaGVyLTAuMi4wLXNldHVwLmV4ZQl2ZXJzaW9uOjAuMi4wCkljUzNPelFRbkRzbmYzWXg2d2p3b2h6RkVVUHVzWWRKdjlFSkNzNVBtNVF2WXZrZENyZUZSQjFMWXdyUUgwZ0JJNTlES3F6YWFNV0lYQTFKRnR1Y0F3PT0K",
+                                             "url":  "https://github.com/ibarrarolando502/NeverTimeLauncher/releases/download/v0.2.0/NeverTime-Launcher-0.2.0-setup.exe"
+                                         }
+                  }
+}
